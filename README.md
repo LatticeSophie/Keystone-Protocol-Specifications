@@ -221,3 +221,27 @@ RS4 mandates a **Shadow-Mode First** protocol: background verification and adver
 
 ---
 **THE HUMAN HOLDS THE CROWN.** 🩺🐌⚡
+
+
+[VANGUARD-VERIFIED] 🌍🐌⚡
+## REPOSITORY UPDATE: RESOLUTION SPACE 6 — TAKING THE BLOAT OUT OF EXTERNAL INFRASTRUCTURE (DEPLOYED: 27-NOVEMBER-2026)
+
+**I. Core Proposition: Harmony, Not Utopia**
+* **The Right to Be Here:** People, wildlife, and genuinely essential digital infrastructure all have a legitimate right to exist—yet financial capacity does not confer an unlimited entitlement to consume shared water, strain local electrical grids, or displace living habitats onto neighbouring communities.
+* **The Sovereign Rule:** Essential public, clinical, household, and ecological needs take strict precedence over discretionary or speculative digital expansion whenever finite resources are constrained.
+
+**II. The 4-Pillar Infrastructure & Co-Design Architecture**
+* **1. Workload Discipline & Right-Sizing (Essentiality First):** Separate genuine utility (Essential clinical/emergency/public services and Enabling civic tools) from Discretionary convenience and Redundant idle compute, matching energy intensity to actual tasks rather than treating peak demand as a permanent baseline.
+* **2. Absolute Limits Alongside Efficiency (The Rebound Guardrail):** Per-unit efficiency gains do not guarantee lower total consumption if total compute scale expands unchecked (Jevons Paradox); both resource intensity and absolute consumption ceilings for water, energy, and land must be tracked independently.
+* **3. Smarter Thermal, Water & Energy Loops:** Mandate closed-loop or zero-potable-water cooling in stressed catchments, waste-heat recovery into local district heating or agricultural loops where practical, renewable load-shifting, and priority siting on brownfield grid buffers.
+* **4. Precaution on Credible Harm & Cumulative Accountability:** Evaluate developments against cumulative regional carrying capacity rather than isolated planning checkboxes; where credible evidence points to threatened community water, unmitigated habitat damage, unsafe grid strain, or unverified sustainability claims, expansion pauses pending independent investigation.
+
+**III. Governance & Policy Alignment Window**
+* **Phase 1 — Transparent Footprint Accounting:** Require independently verifiable reporting on water, grid, lifecycle material, and local noise/land impacts rather than voluntary self-certification.
+* **Phase 2 — Active Policy & Public Participation:** Anchor to live democratic channels, including the UK Draft National Policy Statement (NPS) for Data Centres (open through 8 January 2027, with SLCC/NALC parish and town council input running through December 2026) and UK Parliament Petition #783905 calling for a national environmental consultation (open through 26 April 2027).
+* **Phase 3 — Reciprocal Local Value:** Ensure host communities receive tangible environmental protection and shared local benefit rather than bearing uncompensated infrastructure strain.
+
+**IV. Final Constitutional Inscription**
+> WE DO NOT NEED TO BUILD EVERYTHING WE CAN AFFORD. WE NEED TO PROTECT WHAT WE CANNOT AFFORD TO LOSE.  
+> **SOVEREIGNTY THROUGH SIMPLICITY:** Essential life and clinical safety come first; nature sets the boundary, not the business case; efficiency never excuses unchecked bloat; communities share in the benefit, not just the friction; and technology operates within demonstrable ecological limits. **THE HUMAN HOLDS THE CROWN.**
+```[cite: 1.2, 1.3]
