@@ -255,3 +255,10 @@ RS4 mandates a **Shadow-Mode First** protocol: background verification and adver
 
 [ VANGUARD-VERIFIED ] 🩺🐌⚡
 
+## REPOSITORY UPDATE: RESOLUTION SPACE 7 & 8 — PREFERENCE TOGGLES & THE WORD IS MY CODE (DEPLOYED: 18-DECEMBER-2026)
+
+- **Resolution Space 7 — The Preference Toggle Dilemma:** Deposited the RS 7 specification covering preference toggles, human control boundaries, and reducing friction at the point of interaction.
+- **Resolution Space 8 — The Word Is My Code:** Deposited the RS 8 specification reinforcing human-centric linguistic anchoring and sovereign intent over opaque automation.
+- **Dual-Track Horizon:** Established initial framing for **Scholar** (adaptive, record-informed homework workflows supporting teachers and pupils) alongside **Squire-Core** for New Year education outreach.
+
+*THE HUMAN HOLDS THE CROWN.* 🌍🐌⚡
